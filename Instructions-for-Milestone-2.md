@@ -10,8 +10,7 @@
 **Other points about the Facade and Service layers:**
 * All the classes must be wired via dependency injection. Your service objects should obtain an instance of the EntityManager that way
 * All the facade interfaces must not reference entities, but Transfer Objects only  
-
-**All service interfaces must reference only entities, not Data Transfer Objects**
+* All service interfaces must reference only entities, not Data Transfer Objects
 * You can use Dozer framework to map entity instances to transfer objects. The mapping may be done on Facade Layer
 * Facade layer is used to drive transactions  
 
